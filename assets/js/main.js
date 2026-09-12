@@ -201,4 +201,36 @@
 
   });
 
+  /**
+   * Add a subtle depth response to the one-page work cards.
+   */
+  document.querySelectorAll('.tilt-card').forEach((card) => {
+    card.addEventListener('pointermove', (event) => {
+      if (event.pointerType === 'touch') return;
+      const bounds = card.getBoundingClientRect();
+      const rotateX = ((event.clientY - bounds.top) / bounds.height - 0.5) * -7;
+      const rotateY = ((event.clientX - bounds.left) / bounds.width - 0.5) * 7;
+      card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.01, 1.01, 1.01)`;
+    });
+
+    card.addEventListener('pointerleave', () => {
+      card.style.transform = '';
+    });
+  });
+
+  const hero = document.querySelector('.one-page-hero');
+  const heroObject = document.querySelector('.hero-object');
+  if (hero && heroObject && window.matchMedia('(pointer: fine)').matches) {
+    hero.addEventListener('pointermove', (event) => {
+      const bounds = hero.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+      const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+      heroObject.style.transform = `rotate(5deg) translate(${x * 12}px, ${y * 12}px)`;
+    });
+
+    hero.addEventListener('pointerleave', () => {
+      heroObject.style.transform = '';
+    });
+  }
+
 })();
