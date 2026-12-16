@@ -1,222 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Samuel Lumumba | Web Developer</title>
-  <meta name="description" content="Samuel Lumumba is a web developer creating fast, thoughtful digital experiences for people and businesses.">
-  <meta name="keywords" content="Samuel Lumumba, web developer, frontend developer, Kenya">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101310">
+  <title>Samuel Lumumba — Software Developer</title>
+  <meta name="description" content="Samuel Lumumba is a Computer Science student and software developer in Kenya, building practical web applications, developer tools and experimental systems.">
+  <meta name="author" content="Samuel Lumumba">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Samuel Lumumba — Software Developer">
+  <meta property="og:description" content="Building practical software for real-world problems.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Personal
-  * Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
-  * Updated: Mar 05 2025 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <link rel="stylesheet" href="assets/css/main.css">
 </head>
-
-<body class="index-page">
-
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-
-      <a href="index.html" class="logo d-flex align-items-center">
-        <span class="logo-mark">SL</span>
-        <h1 class="sitename">Samuel Lumumba</h1>
-      </a>
-
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="#home" class="active">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#work">Work</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
-
-    </div>
+<body class="rebuild-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Samuel Lumumba home"><span class="brand-mark">SL</span><span>Samuel Lumumba<small>SOFTWARE DEVELOPER</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#work">Projects</a><a href="#stack">Stack</a><a href="#contact">Contact</a>
+      <a class="nav-resume" href="resume.html">Resume <span>↗</span></a>
+    </nav>
   </header>
-
-  <main class="main">
-
-    <section id="home" class="hero section dark-background one-page-hero">
-      <video class="hero-video" autoplay muted loop playsinline poster="assets/img/work-1627703_1280.jpg" aria-hidden="true">
-        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
-      </video>
-      <div class="hero-grid"></div>
-      <div class="container hero-layout">
-        <div class="hero-copy" data-aos="fade-up">
-          <p class="hero-eyebrow"><span>01</span> Independent digital maker</p>
-          <h1>Interfaces with<br><em>dimension.</em></h1>
-          <p class="hero-intro">I’m Samuel Lumumba. I design and build expressive digital products where thoughtful code meets a strong point of view.</p>
-          <div class="hero-actions">
-            <a href="#work" class="hero-button">Explore selected work <i class="bi bi-arrow-down-right"></i></a>
-            <a href="#contact" class="hero-link">Start a conversation <i class="bi bi-arrow-up-right"></i></a>
-          </div>
-          <div class="hero-meta" aria-label="Availability and specialties">
-            <span><i class="bi bi-circle-fill"></i> Available for select projects</span>
-            <span><i class="bi bi-geo-alt"></i> Nairobi / Remote</span>
-            <span><i class="bi bi-code-slash"></i> Design + build</span>
-          </div>
-        </div>
-        <div class="hero-object" aria-hidden="true" data-aos="fade-left" data-aos-delay="180">
-          <div class="orbital orbital-one"></div>
-          <div class="orbital orbital-two"></div>
-          <div class="hero-card hero-card-back"></div>
-          <div class="hero-card hero-card-front">
-            <span class="card-label">CURRENTLY</span>
-            <strong>Turning ideas<br>into interfaces.</strong>
-            <span class="card-index">SL / 2026</span>
-          </div>
-          <span class="hero-coordinate">01° 17' S<br>36° 49' E</span>
-        </div>
+  <main>
+    <section class="intro-section" id="home">
+      <div class="intro-grid"></div>
+      <div class="intro-content">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE · KENYA</p>
+        <h1>I build software<br>that <em>solves things.</em></h1>
+        <p class="intro-copy">I’m Samuel — a Computer Science student and developer interested in building useful products, reliable systems and thoughtful digital experiences.</p>
+        <div class="intro-actions"><a class="button button-primary" href="#work">Explore my work <span>↘</span></a><a class="text-action" href="mailto:samuellumumba212@gmail.com">Get in touch <span>↗</span></a></div>
+        <div class="intro-foot"><span>01 / ENGINEERING</span><span>WEB · PYTHON · SYSTEMS · AI</span><span>SCROLL TO EXPLORE ↓</span></div>
       </div>
-      <div class="hero-scroll"><span>Scroll to explore</span><i class="bi bi-arrow-down"></i></div>
-    </section>
-
-    <div class="ticker" aria-label="Areas of expertise">
-      <div class="ticker-track"><span>Web development</span><i>✳</i><span>Creative technology</span><i>✳</i><span>Product thinking</span><i>✳</i><span>Web development</span><i>✳</i><span>Creative technology</span><i>✳</i></div>
-    </div>
-
-    <section id="about" class="section about-section">
-      <div class="container split-heading" data-aos="fade-up">
-        <p class="section-kicker">02 / About</p>
-        <div>
-          <h2>Good work sits<br><em>between worlds.</em></h2>
-          <p class="section-lead">The best digital experiences feel effortless because design, technology, and context are working together. That is the space I like to work in.</p>
-          <a href="mailto:samuellumumba212@gmail.com" class="text-link">Say hello <i class="bi bi-arrow-up-right"></i></a>
-        </div>
-      </div>
-      <div class="container about-stats" data-aos="fade-up" data-aos-delay="100">
-        <div><strong>03+</strong><span>Years learning<br>and building</span></div>
-        <div><strong>∞</strong><span>Curiosity for<br>new problems</span></div>
-        <div><strong>01</strong><span>Partner from<br>idea to launch</span></div>
+      <div class="hero-visual" aria-label="Abstract system visualization">
+        <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+        <div class="visual-core"><span>SL</span><small>BUILD / TEST / LEARN</small></div>
+        <span class="visual-tag tag-top">SYSTEMS THINKING</span><span class="visual-tag tag-bottom">EST. IN PROGRESS</span>
+        <span class="visual-cross cross-a">+</span><span class="visual-cross cross-b">+</span>
       </div>
     </section>
-
-    <section id="work" class="section work-section">
-      <div class="container section-header" data-aos="fade-up">
-        <div><p class="section-kicker">03 / Selected work</p><h2>Small selection,<br><em>big intention.</em></h2></div>
-        <p>Some visual studies and digital directions from the studio.</p>
-      </div>
-      <div class="container work-grid">
-        <a class="work-card work-card-large tilt-card" href="portfolio-details.html" data-aos="fade-up">
-          <img src="assets/img/portfolio/technology-8676538_1280.jpg" alt="Abstract technology project">
-          <div class="work-overlay"><span>01 / Digital product</span><h3>Signal /<br>Systems</h3><p>Strategy / UI / Frontend</p><i class="bi bi-arrow-up-right"></i></div>
-        </a>
-        <a class="work-card tilt-card" href="portfolio-details.html" data-aos="fade-up" data-aos-delay="100">
-          <img src="assets/img/portfolio/innovation-561388_1280.jpg" alt="Innovation project">
-          <div class="work-overlay"><span>02 / Brand direction</span><h3>New<br>Perspectives</h3><p>Identity / Art direction</p><i class="bi bi-arrow-up-right"></i></div>
-        </a>
-        <a class="work-card tilt-card" href="portfolio-details.html" data-aos="fade-up" data-aos-delay="160">
-          <img src="assets/img/portfolio/desk-1284085_1280.jpg" alt="Desktop workspace project">
-          <div class="work-overlay"><span>03 / Web experience</span><h3>Quiet<br>Momentum</h3><p>Web design / Development</p><i class="bi bi-arrow-up-right"></i></div>
-        </a>
+    <div class="ticker-line"><div>SOFTWARE ENGINEERING <b>✳</b> PRODUCT DEVELOPMENT <b>✳</b> CREATIVE PROBLEM SOLVING <b>✳</b> SOFTWARE ENGINEERING <b>✳</b> PRODUCT DEVELOPMENT <b>✳</b></div></div>
+    <section class="content-section about-block" id="about">
+      <div class="section-label">01 / A LITTLE ABOUT ME</div>
+      <div class="about-copy"><h2>Curiosity is useful.<br><em>Building is better.</em></h2><div><p>I’m studying Computer Science at Multimedia University of Kenya. Outside the classroom, I learn by building: taking an idea, breaking it into smaller problems, and working through the engineering needed to make it real.</p><p>My interests span full-stack development, Python, data-driven systems and applied AI. I value clear thinking, maintainable code and software that earns its place by being genuinely useful.</p><a class="underlined-link" href="resume.html">More about my background <span>↗</span></a></div></div>
+    </section>
+    <section class="content-section projects-block" id="work">
+      <div class="section-top"><div><div class="section-label">02 / SELECTED PROJECTS</div><h2>Work in <em>progress.</em></h2></div><a class="underlined-link" href="portfolio.html">View project index <span>↗</span></a></div>
+      <p class="section-intro">A selection of systems I’ve been developing and exploring. Each project is a chance to solve a concrete problem and deepen my engineering practice.</p>
+      <div class="project-grid">
+        <article class="project-card project-ledger"><div class="project-top"><span>01 / PRODUCT SOFTWARE</span><span class="project-state">ONGOING</span></div><div class="project-art ledger-art"><div class="ledger-window"><div class="window-bar"><i></i><i></i><i></i><span>LEDGER / OVERVIEW</span></div><div class="ledger-body"><div class="ledger-side"></div><div class="ledger-main"><div class="ledger-metric"></div><div class="ledger-metric short"></div><div class="ledger-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div></div><h3>Ledger</h3><p>An offline-first business record and operations tool, designed around dependable data capture and day-to-day workflows.</p><div class="project-meta"><span>PWA · OFFLINE WORKFLOWS</span><span>CASE STUDY IN PROGRESS</span></div></article>
+        <article class="project-card project-quant"><div class="project-top"><span>02 / RESEARCH ENGINEERING</span><span class="project-state">EXPERIMENTAL</span></div><div class="project-art quant-art"><div class="chart-label">QUANT ENGINE <span>RESEARCH PIPELINE</span></div><div class="candles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="chart-footer"><span>DATA → SIGNALS → VALIDATION</span><b>01 / 03</b></div></div><h3>Quant Engine</h3><p>A research-oriented trading pipeline exploring market data ingestion, technical indicators and strategy validation.</p><div class="project-meta"><span>PYTHON · MT5 · BACKTESTING</span><a href="https://github.com/samuel212-eng/Quant-engine" target="_blank" rel="noopener">SOURCE CODE ↗</a></div></article>
+        <article class="project-card project-asre"><div class="project-top"><span>03 / APPLIED AI</span><span class="project-state">EXPERIMENTAL</span></div><div class="project-art asre-art"><div class="node node-one">INPUT</div><div class="node node-two">RESEARCH</div><div class="node node-three">SYNTHESIS</div><div class="node node-four">OUTPUT</div><div class="node-line line-one"></div><div class="node-line line-two"></div><div class="node-line line-three"></div><div class="asre-caption">AUTONOMOUS SCIENTIFIC RESEARCH ENGINE</div></div><h3>ASRE</h3><p>An experimental research system exploring how autonomous workflows can support scientific investigation and knowledge synthesis.</p><div class="project-meta"><span>PYTHON · AI · WORKFLOWS</span><a href="https://github.com/samuel212-eng/ASRE" target="_blank" rel="noopener">SOURCE CODE ↗</a></div></article>
+        <article class="project-card project-eventify"><div class="project-top"><span>04 / WEB APPLICATION</span><span class="project-state">BUILT</span></div><div class="project-art event-art"><div class="event-window"><div class="event-head">EVENTIFY <span>YOUR EVENTS, ORGANISED.</span></div><div class="event-row"><b>01</b><span>Event management</span><i>↗</i></div><div class="event-row"><b>02</b><span>Authentication</span><i>↗</i></div><div class="event-row"><b>03</b><span>CRUD workflows</span><i>↗</i></div></div></div><h3>Eventify</h3><p>An event management web application built to practise authentication, data management and full-stack application structure.</p><div class="project-meta"><span>DJANGO · PYTHON · BOOTSTRAP</span><span>PROJECT OVERVIEW</span></div></article>
       </div>
     </section>
-
-    <section id="services" class="section services-section">
-      <div class="container section-header" data-aos="fade-up">
-        <div><p class="section-kicker">04 / Capabilities</p><h2>From first thought<br><em>to final detail.</em></h2></div>
-      </div>
-      <div class="container service-list" data-aos="fade-up" data-aos-delay="100">
-        <div><span>01</span><h3>Web development</h3><p>Fast, responsive websites and products built to feel as good as they function.</p><i class="bi bi-arrow-up-right"></i></div>
-        <div><span>02</span><h3>Interface design</h3><p>Clear visual systems that give complex ideas an inviting, memorable shape.</p><i class="bi bi-arrow-up-right"></i></div>
-        <div><span>03</span><h3>Product thinking</h3><p>Early-stage clarity, useful prototypes, and a pragmatic path from concept to launch.</p><i class="bi bi-arrow-up-right"></i></div>
-      </div>
+    <section class="content-section stack-block" id="stack">
+      <div class="section-label">03 / TOOLS & TECHNOLOGIES</div><div class="stack-heading"><h2>Tools I use<br><em>to make things work.</em></h2><p>My toolkit is evolving. These are technologies I’ve worked with across coursework, experiments and personal projects — not a claim of mastery in every tool.</p></div>
+      <div class="stack-groups"><div><span>LANGUAGES</span><p>Python <b>·</b> JavaScript <b>·</b> C <b>·</b> HTML <b>·</b> CSS</p></div><div><span>FRAMEWORKS & PLATFORMS</span><p>Django <b>·</b> React <b>·</b> Next.js <b>·</b> Bootstrap</p></div><div><span>TOOLS & PRACTICES</span><p>Git <b>·</b> GitHub <b>·</b> Docker <b>·</b> REST APIs <b>·</b> Testing</p></div><div><span>AREAS OF INTEREST</span><p>Full-stack systems <b>·</b> Data workflows <b>·</b> Applied AI <b>·</b> Quant research</p></div></div>
     </section>
-
-    <section class="section lab-section">
-      <div class="container lab-grid" data-aos="fade-up">
-        <div>
-          <p class="section-kicker">05 / The lab</p>
-          <h2>Still curious,<br><em>always making.</em></h2>
-        </div>
-        <div class="lab-note">
-          <span class="lab-status"><i class="bi bi-circle-fill"></i> Experiments in progress</span>
-          <p>A corner for the ideas that are too early to call projects: motion studies, small tools, and visual systems built to learn something new.</p>
-          <a href="portfolio.html" class="text-link">Visit the lab <i class="bi bi-arrow-up-right"></i></a>
-        </div>
-      </div>
-      <div class="container lab-marquee" aria-label="Current experiments">
-        <span>Cursor studies</span><i>✳</i><span>Generative type</span><i>✳</i><span>Useful little tools</span><i>✳</i><span>Motion systems</span>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact-section">
-      <div class="container contact-inner" data-aos="fade-up">
-        <p class="section-kicker">06 / Contact</p>
-        <h2>Have a good<br><em>problem?</em></h2>
-        <p>Tell me what you are working on. The best projects usually start with a simple conversation.</p>
-        <a href="mailto:samuellumumba212@gmail.com" class="contact-email">samuellumumba212@gmail.com <i class="bi bi-arrow-up-right"></i></a>
-      </div>
-    </section>
-
+    <section class="contact-block" id="contact"><div class="contact-inner"><div class="section-label">04 / HAVE A PROBLEM TO SOLVE?</div><h2>Let’s make<br><em>something useful.</em></h2><p>Have a project, collaboration idea or a technical problem worth exploring? I’d be glad to hear about it.</p><a class="contact-mail" href="mailto:samuellumumba212@gmail.com">samuellumumba212@gmail.com <span>↗</span></a><div class="contact-links"><a href="https://github.com/samuel212-eng" target="_blank" rel="noopener">GITHUB ↗</a><a href="mailto:samuellumumba212@gmail.com">EMAIL ↗</a><a href="resume.html">RESUME ↗</a></div></div></section>
   </main>
-
-  <footer id="footer" class="footer dark-background one-page-footer">
-    <div class="container">
-      <h3 class="sitename">Samuel Lumumba</h3>
-      <p>Digital products with a little more feeling.</p>
-      <div class="social-links d-flex justify-content-center">
-        <a href="mailto:samuellumumba212@gmail.com" aria-label="Email Samuel"><i class="bi bi-envelope"></i></a>
-        <a href="contact.html" aria-label="Contact Samuel"><i class="bi bi-chat-left-text"></i></a>
-      </div>
-      <div class="container">
-        <div class="copyright">
-          <span>© 2026</span> <strong class="px-1 sitename">Samuel Lumumba</strong> <span>All Rights Reserved</span>
-        </div>
-        <div class="credits">
-          Designed and built by Samuel Lumumba
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-
-  <!-- Main JS File -->
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">SL</span><span>Samuel Lumumba<small>SOFTWARE DEVELOPER</small></span></a><span>DESIGNED & BUILT WITH INTENTION · © <span id="year">2026</span></span><a href="#home">BACK TO TOP ↑</a></footer>
   <script src="assets/js/main.js"></script>
-
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('.site-nav');
+    menuButton?.addEventListener('click', () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      navigation.classList.toggle('is-open', !isOpen);
+    });
+    navigation?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navigation.classList.remove('is-open');
+      menuButton?.setAttribute('aria-expanded', 'false');
+    }));
+    document.querySelector('#year').textContent = new Date().getFullYear();
+  </script>
 </body>
-
 </html>
